@@ -13,7 +13,7 @@ SELECT *
 FROM dbo.book AS b
 WHERE b.publisher = 'Thomson Reuters'
 AND b.publication_year = 2008
-ORDER BY b.price DESC;
+ORDER BY b.price DESC; 
 
 --The library needs a list of titles with the author, publisher, and number of pages. Only include titles with more than 700 or fewer than 500 pages. Also, the price must be less than 35. The list should show the titles with the most pages first.
 --Your code below this line
